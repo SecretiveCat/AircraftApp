@@ -1,0 +1,16 @@
+﻿# Visual Studio / C++ / C#
+.vs/
+Debug/
+Release/
+x64/
+x86/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.tlog
+*.ilk
+*.pdb
+*.exe

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AircraftApp/AircraftApp.vcxproj" Id="11ab2e23-10bb-4f38-88e3-4201108ddd06" />
+</Solution>
